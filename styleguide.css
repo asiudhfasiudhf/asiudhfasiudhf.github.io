@@ -1,0 +1,136 @@
+:root {
+  --jetbrains-mono-15-regular-font-family: "JetBrains Mono", Helvetica;
+  --jetbrains-mono-15-regular-font-weight: 400;
+  --jetbrains-mono-15-regular-font-size: 15.199999809265137px;
+  --jetbrains-mono-15-regular-letter-spacing: 0px;
+  --jetbrains-mono-15-regular-line-height: 26.600000381469727px;
+  --jetbrains-mono-15-regular-font-style: normal;
+  --jetbrains-mono-13-regular-font-family: "JetBrains Mono", Helvetica;
+  --jetbrains-mono-13-regular-font-weight: 400;
+  --jetbrains-mono-13-regular-font-size: 12.800000190734863px;
+  --jetbrains-mono-13-regular-letter-spacing: 0px;
+  --jetbrains-mono-13-regular-line-height: 19.84000015258789px;
+  --jetbrains-mono-13-regular-font-style: normal;
+  --jetbrains-mono-15-bold-font-family: "JetBrains Mono", Helvetica;
+  --jetbrains-mono-15-bold-font-weight: 700;
+  --jetbrains-mono-15-bold-font-size: 15.199999809265137px;
+  --jetbrains-mono-15-bold-letter-spacing: 0px;
+  --jetbrains-mono-15-bold-line-height: 26.600000381469727px;
+  --jetbrains-mono-15-bold-font-style: normal;
+  --jetbrains-mono-12-regular-font-family: "JetBrains Mono", Helvetica;
+  --jetbrains-mono-12-regular-font-weight: 400;
+  --jetbrains-mono-12-regular-font-size: 12px;
+  --jetbrains-mono-12-regular-letter-spacing: 3px;
+  --jetbrains-mono-12-regular-line-height: normal;
+  --jetbrains-mono-12-regular-font-style: normal;
+  --bebas-neue-13-regular-font-family: "Bebas Neue", Helvetica;
+  --bebas-neue-13-regular-font-weight: 400;
+  --bebas-neue-13-regular-font-size: 12.800000190734863px;
+  --bebas-neue-13-regular-letter-spacing: 1.5360000133514404px;
+  --bebas-neue-13-regular-line-height: normal;
+  --bebas-neue-13-regular-font-style: normal;
+  --bebas-neue-20-regular-font-family: "Bebas Neue", Helvetica;
+  --bebas-neue-20-regular-font-weight: 400;
+  --bebas-neue-20-regular-font-size: 20px;
+  --bebas-neue-20-regular-letter-spacing: 0px;
+  --bebas-neue-20-regular-line-height: 26.600000381469727px;
+  --bebas-neue-20-regular-font-style: normal;
+  --bebas-neue-38-regular-font-family: "Bebas Neue", Helvetica;
+  --bebas-neue-38-regular-font-weight: 400;
+  --bebas-neue-38-regular-font-size: 38.400001525878906px;
+  --bebas-neue-38-regular-letter-spacing: 5.760000228881836px;
+  --bebas-neue-38-regular-line-height: normal;
+  --bebas-neue-38-regular-font-style: normal;
+  --bebas-neue-18-regular-font-family: "Bebas Neue", Helvetica;
+  --bebas-neue-18-regular-font-weight: 400;
+  --bebas-neue-18-regular-font-size: 17.600000381469727px;
+  --bebas-neue-18-regular-letter-spacing: 6.159999847412109px;
+  --bebas-neue-18-regular-line-height: normal;
+  --bebas-neue-18-regular-font-style: normal;
+  --bebas-neue-14-regular-font-family: "Bebas Neue", Helvetica;
+  --bebas-neue-14-regular-font-weight: 400;
+  --bebas-neue-14-regular-font-size: 13.600000381469727px;
+  --bebas-neue-14-regular-letter-spacing: 5.440000057220459px;
+  --bebas-neue-14-regular-line-height: normal;
+  --bebas-neue-14-regular-font-style: normal;
+  --bebas-neue-26-regular-font-family: "Bebas Neue", Helvetica;
+  --bebas-neue-26-regular-font-weight: 400;
+  --bebas-neue-26-regular-font-size: 25.600000381469727px;
+  --bebas-neue-26-regular-letter-spacing: 3.8399999141693115px;
+  --bebas-neue-26-regular-line-height: normal;
+  --bebas-neue-26-regular-font-style: normal;
+  --anton-18-regular-font-family: "Anton", Helvetica;
+  --anton-18-regular-font-weight: 400;
+  --anton-18-regular-font-size: 24px;
+  --anton-18-regular-letter-spacing: 0.36800000071525574px;
+  --anton-18-regular-line-height: normal;
+  --anton-18-regular-font-style: normal;
+  --anton-34-regular-font-family: "Anton", Helvetica;
+  --anton-34-regular-font-weight: 400;
+  --anton-34-regular-font-size: 33.599998474121094px;
+  --anton-34-regular-letter-spacing: 0px;
+  --anton-34-regular-line-height: 42px;
+  --anton-34-regular-font-style: normal;
+  --anton-31-regular-font-family: "Anton", Helvetica;
+  --anton-31-regular-font-weight: 400;
+  --anton-31-regular-font-size: 30.719999313354492px;
+  --anton-31-regular-letter-spacing: 0px;
+  --anton-31-regular-line-height: 38.400001525878906px;
+  --anton-31-regular-font-style: normal;
+  --anton-21-regular-font-family: "Anton", Helvetica;
+  --anton-21-regular-font-weight: 400;
+  --anton-21-regular-font-size: 20.799999237060547px;
+  --anton-21-regular-letter-spacing: 0px;
+  --anton-21-regular-line-height: 26px;
+  --anton-21-regular-font-style: normal;
+  --anton-112-bold-font-family: "Anton", Helvetica;
+  --anton-112-bold-font-weight: 400;
+  --anton-112-bold-font-size: 111px;
+  --anton-112-bold-letter-spacing: -2.240000009536743px;
+  --anton-112-bold-line-height: 95.19999694824219px;
+  --anton-112-bold-font-style: normal;
+  --anton-108-bold-font-family: "Anton", Helvetica;
+  --anton-108-bold-font-weight: 400;
+  --anton-108-bold-font-size: 107.5199966430664px;
+  --anton-108-bold-letter-spacing: -2.150399923324585px;
+  --anton-108-bold-line-height: 91.39199829101562px;
+  --anton-108-bold-font-style: normal;
+  --anton-56-bold-font-family: "Anton", Helvetica;
+  --anton-56-bold-font-weight: 400;
+  --anton-56-bold-font-size: 56px;
+  --anton-56-bold-letter-spacing: -1.1200000047683716px;
+  --anton-56-bold-line-height: 47.599998474121094px;
+  --anton-56-bold-font-style: normal;
+  --zxc-imported-green-300: rgba(74, 222, 128, 1);
+  --zxc-imported-warm-grey-100: rgba(232, 228, 216, 1);
+  --zxc-imported-yellow-400: rgba(212, 175, 55, 1);
+  --zxc-imported-grey-200: rgba(201, 201, 192, 1);
+  --zxc-imported-grey-900: rgba(17, 17, 17, 1);
+  --zxc-imported-white: rgba(255, 255, 255, 1);
+  --zxc-imported-grey-400: rgba(138, 138, 130, 1);
+  --zxc-imported-red-400: rgba(220, 38, 38, 1);
+  --zxc-imported-black: rgba(7, 7, 7, 1);
+  --zxc-imported-grey-500: rgba(119, 119, 119, 1);
+  --color-scheme-accents-green: var(--color-contrast-light-accents-green);
+  --color-contrast-light-accents-green: rgba(52, 199, 89, 1);
+  --color-contrast-dark-accents-green: rgba(48, 209, 88, 1);
+}
+
+
+[data-color-scheme-mode="light"] {
+  --color-scheme-accents-green: var(--color-contrast-light-accents-green);
+}
+
+[data-color-scheme-mode="dark"] {
+  --color-scheme-accents-green: var(--color-contrast-dark-accents-green);
+}
+
+[data-color-contrast-mode="default"] {
+  --color-contrast-light-accents-green: rgba(52, 199, 89, 1);
+  --color-contrast-dark-accents-green: rgba(48, 209, 88, 1);
+}
+
+[data-color-contrast-mode="increased-contrast"] {
+  --color-contrast-light-accents-green: rgba(0, 137, 50, 1);
+  --color-contrast-dark-accents-green: rgba(74, 217, 104, 1);
+}
