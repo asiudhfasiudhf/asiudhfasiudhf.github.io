@@ -11,7 +11,7 @@
 ---
 
 ## 📸 Скриншоты
-[](img/preview-desktop-1.png)
+![](img/preview-desktop-1.png)
 
 
 ---
