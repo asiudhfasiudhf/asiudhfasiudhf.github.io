@@ -49,3 +49,19 @@
 
 4. Открой **папку проекта** в VS Code: `File → Open Folder…` → выбери `asiudhfasiudhf.github.io-main`.
 5. В проводнике слева нажми правой кнопкой по `index.html` → **Open with Live Server**.
+
+## 📁 Структура проекта
+
+- `index.html` — разметка 
+- `style.css` — основные стили 
+- `tablet.css` — стили планшета
+- `mobile.css` — стили мобильного
+- `globals.css` — сброс и база
+- `styleguide.css` — CSS-переменные
+- `script.js` — слайдер, лайтбокс, формы
+- `img/` — изображения
+
+## 🔗 Ссылки
+
+- **Техническое задание:** [ТЗ.docx](ТЗ.docx)
+- **Макеты:** [figma](https://www.figma.com/design/dZuDGqgkScoD3LTdaPq887/Untitled?node-id=0-1&t=AW0jmrkjwHE5YHLz-1)
