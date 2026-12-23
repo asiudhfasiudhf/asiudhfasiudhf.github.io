@@ -55,7 +55,7 @@
 - `index.html` — разметка 
 - `style.css` — основные стили 
 - `tablet.css` — стили планшета
-- `mobile.css` — стили мобильного
+- `mobile.css` — стили телефона
 - `globals.css` — сброс и база
 - `styleguide.css` — CSS-переменные
 - `script.js` — слайдер, лайтбокс, формы
